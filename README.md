@@ -1,7 +1,7 @@
 # 👋(>▽<*)o Yoo!
 ## 🪴 About Me
 - I am Supphakon Yimi, or Korn. ✨ <br>
-- I'm 19 years old who love tech stuff! 💻 <br>
+- I'm 20 years old who love tech stuff! 💻 <br>
 - Graduated from Princess Chulabhorn Science High School Nakhon Si Thammarat, Thailand 📚 <br>
 - Studying Computing & AI at The Hong Kong Polytechnic University ⌘
 
